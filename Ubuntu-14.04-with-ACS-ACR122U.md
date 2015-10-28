@@ -10,4 +10,4 @@ The following list should get you up to speed in no-time at all, in order to get
 1. Start the service `sudo service pcscd restart`
 1. Download the `.jar` file in the releases tab
 1. since Linux is so standardized, locate your copy of `libpcsclite.so.1` since its not where Java expects it is `locate libpcsclite.so.1`
-1. Run the jar `java -Dsun.security.smardcardio.library=<Found location in the previous step> -jar rfid-reader2keyboard.jar`
+1. Run the jar `java -Dsun.security.smartcardio.library=<Found location in the previous step> -jar rfid-reader2keyboard.jar`
