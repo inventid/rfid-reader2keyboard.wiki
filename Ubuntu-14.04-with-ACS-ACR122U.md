@@ -4,6 +4,7 @@ The following list should get you up to speed in no-time at all, in order to get
 1. Install Ubuntu 14.04
 1. Update all the things `sudo apt-get update && sudo apt-get upgrade -y`
 1. Install some NFC libraries `sudo apt-get install libccid pcscd libpcsclite-dev libpcsclite1`
+1. Install Java8 `sudo add-apt-repository ppa:webupd8team/java && sudo apt-get update && sudo apt-get install oracle-java8-installer`
 1. Unload a kernel module `sudo modprobe -r pn533`
 1. Start the service `sudo service pcscd restart`
 1. Download the `.jar` file in the releases tab
